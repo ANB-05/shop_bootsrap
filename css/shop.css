@@ -1,0 +1,301 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.9)) , url('../img/headerpic.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.banner{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.banner-header{
+    animation-name: anim;
+    animation-duration: 2s;
+    animation-fill-mode: backwards;
+    font-weight: bolder;
+}
+
+.bannernav{
+    padding: 40px 0;
+    transition: all 1s;
+}
+
+.bannernav2{
+    padding: 10px 0;
+}
+
+.banner-par{
+    animation-name: anim2;
+    animation-duration: 2s;
+}
+
+.bbb{
+    animation: animcolor 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.navmenu{
+    background: linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.9));
+}
+
+.navmenu ul li{
+    transition: all .3s;
+}
+
+.navmenu ul li:hover{
+    background: orange;
+    color: white;
+    border-radius: 5px;
+}
+
+.navmenu .line1,
+.navmenu .line2,
+.navmenu .line3 {
+    width: 23px;
+    height: 3px;
+    background: black;
+    margin: 5px;
+    transition: all .4s;
+}
+
+.change .line1{
+    transform: rotate(-45deg) translate(-5px,6px);
+}
+.change .line2{
+    opacity: 0;
+}
+.change .line3{
+    transform: rotate(45deg) translate(-5px,-6px);
+}
+
+
+
+.award{
+    background: #151f20;
+}
+
+.fromleft{
+    animation-name: fromleft;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.fromright{
+    animation-name: fromright;
+    animation-duration: 3s;
+}
+
+.card-shadow{
+    box-shadow: 5px 8px 20px #444;
+    transition: all .4s;
+}
+
+.card-shadow:hover{
+    transform: translateY(-10px);
+}
+
+.heading{
+    position:absolute;
+    bottom: 50px;
+    right: 43px;
+    width: 91%;
+    font-weight: bolder;
+    background: rgba(80, 80, 255, 0.618);
+}
+
+.underline{
+    width: 100%;
+    height: 10px;
+    background: orange;
+}
+
+.ulcards{
+    list-style: none;
+    text-align:center;
+    width: 100%;
+    margin: auto;
+}
+
+.card-1,.card-2,.card-3{
+    background: linear-gradient(rgb(195, 46, 0),rgb(167, 0, 56));
+    max-width: 370px;
+    box-shadow: 2px 4px 20px black;
+}
+
+.card-list-item{
+    border-bottom: 1px solid white;
+
+}
+
+.member-card-btn{
+    background: #2989b9;
+    color: white;
+    width: 130px;
+    border-radius: 25px;
+    box-shadow: 2px 8px 5px rgba(0, 0, 0, 0.523);
+    transition: all .4s;
+}
+
+.member-card-btn:hover{
+    background: #0a71a4;
+    width: 180px;
+}
+
+.movefromleft{
+    animation-name: movefromleft;
+    animation-duration: 2s;
+}
+
+.movefromright{
+    animation-name: movefromright;
+    animation-duration: 2s;
+}
+
+.movefrombottom{
+    animation-name: movefrombottom;
+    animation-duration: 2s;
+}
+
+.footerinput{
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid white;
+    transition: all .4s;
+}
+
+.footerinput::placeholder{
+    color: white;
+    background: transparent;
+}
+
+.footerinput:focus{
+    color: white;
+    border-bottom: 1px solid red;
+    background: transparent;
+    outline: none;
+    border: none;
+}
+
+.contnact1{
+    background: linear-gradient(305deg,rgb(28, 28, 28)40%,rgba(50, 48, 48, 0.543));
+}
+
+.contact2{
+    background: linear-gradient(100deg,rgb(130, 130, 130),rgb(0, 0, 0),rgb(134, 134, 134));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes anim{
+    0%{
+        opacity: 0;
+        transform: translate(-120px);
+    }
+    100%{
+        opacity: 1;
+        transform: translate(0px);
+    }
+}
+
+@keyframes anim2{
+    0%{
+        opacity: 0;
+        transform: translate(120px);
+    }
+    100%{
+        opacity: 1;
+        transform: translate(0px);
+    }
+}
+
+@keyframes animcolor{
+    0%{
+        color: red;
+    }
+    100%{
+        color: white;
+    }
+}
+
+@keyframes fromleft{
+    0%{
+        transform: translateY(10px);
+    }
+    100%{
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes fromright{
+    0%{
+        transform: translateX(30px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes movefromleft{
+    0%{
+        transform: translateX(-100px);
+        
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes movefromright{
+    0%{
+        transform: translateX(100px);
+        
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes movefrombottom{
+    0%{
+        transform: translateY(100px);
+        
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}

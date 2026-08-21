@@ -1,0 +1,93 @@
+.ful{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.sidebar{
+    height: 100vh;
+    background: rgba(19, 0, 60, 0.682);
+    color: white;
+    box-shadow: -5px 7px 25px black;
+}
+
+.borderbut{
+    border-bottom: 1px solid white;
+}
+
+.psidebar li.activeli{
+    background-color: rgba(255, 166, 0, 0.309);
+}
+
+.psidebar li{
+    border-radius: 5px;
+    font-size: 25px;
+    background: orange;
+    color: white;
+    transition: .3s;
+    list-style: none;
+}
+
+.psidebar li:hover{
+    background-color: brown;
+    transform: translateY(-2px);
+}
+
+.psearchinp{
+    background: transparent;
+    color: white;
+    border: none;
+    border-bottom: 1px solid white;
+}
+
+.psearchinp:focus{
+    background:transparent;
+    outline: none;
+    color: white;
+    border-bottom: 2px solid red;
+
+}
+
+.psearchinp::placeholder{
+    color: white;
+}
+
+.psearchbtn{
+    background: orange;
+    color: black;
+    padding: 10px 8px;
+    border-radius: 50px;
+}
+
+.pcard-comman{
+    box-shadow: 2px 3px 5px #999;
+    transition: all .4s;
+}
+
+.pcard-comman:hover{
+    box-shadow: 2px 3px 15px #999;
+    transform: translateY(-2px);
+}
+
+.ptaskcard{
+    border-right: 3px solid red;
+}
+
+.iedit{
+    cursor: pointer;
+}
+
+@media(max-width:768px){
+    .top-nav{
+        position: static;
+    }
+    .sidebar{
+        position: static;
+        height: auto;
+    }
+}
+
+
+

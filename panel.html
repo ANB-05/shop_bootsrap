@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>panel</title>
+    <link rel="title icon" type="image/png" href="img/sitetitle2.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="cssFont/all.min.css">
+</head>
+<body>
+<!-- navigation -->
+    <nav class="navbar navbar-expand-md bg-light">
+        <button class="navbar-toggler m-2 bg-light" data-bs-toggle="collapse" data-bs-target="#mynav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="navbar-collapse collapse" id="mynav">
+                <div class="container-fluid">
+                    <div class="row">
+                    <!-- sidebar -->
+                    <div class="col-xl-2 col-lg-3 col-md-4 fixed-top sidebar">
+                        <a href="" class="navbar-brand text-center text-white d-block mx-auto py-3 borderbut">My-shop</a>
+                        <div class="borderbut py-3">
+                            <img src="img/sitetitle2.png" class="rounded-circle" width="50px">
+                            <a href="" class="text-white text-decoration-none me-3">احمد احمدی</a>
+                        </div>
+                        <div class="nav-bar list-unstyled flex-column mt-4 psidebar">
+                            <li class="nav-item mb-3 "><a href="home.html" class="nav-link text-white p-3"><i class="fa fa-home "></i>خانه</a></li>
+                            <li class="nav-item mb-3 activeli"><a href="" class="nav-link text-white p-3"><i class="fa fa-user"></i>پنل</a></li>
+                            <li class="nav-item mb-3"><a href="" class="nav-link text-white p-3"><i class="fa fa-message"></i>پیام ها</a></li>
+                            <li class="nav-item mb-3"><a href="shop.html" class="nav-link text-white p-3"><i class="fa fa-shopping-cart"></i>فروشگاه</a></li>
+                            <li class="nav-item mb-3"><a href="" class="nav-link text-white p-3"><i class="fa fa-chart-line"></i>تحلیل</a></li>
+                            <li class="nav-item mb-3"><a href="" class="nav-link text-white p-3"><i class="fa fa-chart-bar"></i>جدول ها</a></li>
+                            <li class="nav-item mb-3"><a href="" class="nav-link text-white p-3"><i class="fa fa-wrench"></i>تنظیمات</a></li>
+                        </div>
+                    </div>
+                    <!-- topnav -->
+                    <div class="col-xl-10 col-lg-9 col-md-8 fixed-top bg-secondary text-white me-auto top-nav">
+                        <div class="row py-2">
+                            <div class="col-md-4">
+                                <h4 class="text-light">داشبورد</h4>
+                            </div>
+                            <div class="col-md-5">
+                                <form class="" action="">
+                                    <div class="input-group">
+                                        <button class="psearchbtn btn"><i class="fa fa-search text-black p-3 rounded-circle"></i></button>
+                                        <input type="text" placeholder="جستجو" class="psearchinp form-control">
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="col-md-3">
+                                <ul class="navbar-nav flex-row justify-content-between" style="font-size: 30px;">
+                                    <li class="nav-item"><a href="" class="nav-link"><i class="fa fa-comment text-white"></i></a></li>
+                                    <li class="nav-item"><a href="" class="nav-link"><i class="fa fa-bell text-white"></i></a></li>
+                                    <li class="nav-item me-md-auto"><a href="#logout" data-bs-toggle="modal" class="nav-link"><i class="fa fa-sign-out text-danger"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+<!-- modal -->
+    <div class="modal fade" id="logout">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4>آیا میخواهید خارج شوید؟</h4>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted">در صورت خروج برای دسترسی به پنل دوباره باید وارد شوید</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-success" data-bs-dismiss="modal">میمانم</button>
+                    <button class="btn btn-danger">خارج میشوم</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- cards -->
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-10 col-lg-9 col-md-8 mt-5 me-auto">
+                    <div class="row pt-md-5 mt-md-2 mb-5">
+                        <!-- card-1 -->
+                        <div class="col-lg-3 col-md-6 p-2">
+                            <div class="card pcard-comman">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="text-secondary">
+                                            <h5>فروش</h5>
+                                            <h5>30 میلیون</h5>
+                                        </div>
+                                        <i class="fas fa-shopping-cart text-warning fa-3x"></i>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-secondary text-start">
+                                    <i class="fa fa-sync"></i>
+                                    <span>بروزرسانی</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card-2 -->
+                        <div class="col-lg-3 col-md-6 p-2">
+                            <div class="card pcard-comman">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="text-secondary">
+                                            <h5>هزینه ها</h5>
+                                            <h5>5 میلیون</h5>
+                                        </div>
+                                        <i class="fas fa-money-bill fa-3x" style="color: green;"></i>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-secondary text-start">
+                                    <i class="fa fa-sync"></i>
+                                    <span>بروزرسانی</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card-3 -->
+                        <div class="col-lg-3 col-md-6 p-2">
+                            <div class="card pcard-comman">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="text-secondary">
+                                            <h5>کاربران</h5>
+                                            <h5>100،000</h5>
+                                        </div>
+                                        <i class="fas fa-users text-primary fa-3x"></i>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-secondary text-start">
+                                    <i class="fa fa-sync"></i>
+                                    <span>بروزرسانی</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card-4 -->
+                        <div class="col-lg-3 col-md-6 p-2">
+                            <div class="card pcard-comman">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="text-secondary">
+                                            <h5>بازدید</h5>
+                                            <h5>1000000</h5>
+                                        </div>
+                                        <i class="fas fa-eye text-black fa-3x"></i>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-secondary text-start">
+                                    <i class="fa fa-sync"></i>
+                                    <span>بروزرسانی</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- tasklist -->
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-10 col-lg-9 col-md-8 mt-5 me-auto">
+                    <div class="row">
+                        <!-- progress -->
+                        <div class="col-lg-6">
+                            <div class="bg-dark text-white p-4 rounded">
+                                <h4 class="mb-4">پروژه ها</h4>
+                                <hr style="color: white;width: 100%;">
+                                <h4 class="my-4">کتابخانه ها</h4>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" style="width: 70%;font-size: 20px;">70%</div>
+                                </div>
+                                <h4 class="my-4">اپلیکیشن</h4>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 20%;font-size: 20px;">20%</div>
+                                </div>
+                                <h4 class="my-4">سرویس ها</h4>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 40%;font-size: 20px;">40%</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- tasklist -->
+                        <div class="col-lg-6">
+                            <div class="container-fluid bg-white mt-5 mt-md-0">
+                                <h4 class="mb-3">تسک ها</h4>
+                                <div class="row py-3 shadow align-items-center ptaskcard">
+                                    <div class="col-1">
+                                        <input type="checkbox" checked>
+                                    </div>
+                                    <div class="col-9">خرید سرویس جدید</div>
+                                    <div class="col-1">
+                                        <a class="iedit"><i class="fa fa-edit text-success"></i></a>
+                                    </div>
+                                    <div class="col-1">
+                                        <a style="cursor: pointer;" class="itrash"><i class="fa fa-trash text-danger"></i></a>
+                                    </div>
+                                </div>
+                                <!-- task-2 -->
+                                 <div class="row py-3 my-4 shadow align-items-center ptaskcard">
+                                    <div class="col-1">
+                                        <input type="checkbox" checked>
+                                    </div>
+                                    <div class="col-9">خرید سرویس جدید</div>
+                                    <div class="col-1">
+                                        <a class="iedit"><i class="fa fa-edit text-success"></i></a>
+                                    </div>
+                                    <div class="col-1">
+                                        <a style="cursor: pointer;" class="itrash"><i class="fa fa-trash text-danger"></i></a>
+                                    </div>
+                                </div>
+                                <!-- task-3 -->
+                                 <div class="row py-3 shadow align-items-center ptaskcard">
+                                    <div class="col-1">
+                                        <input type="checkbox" checked>
+                                    </div>
+                                    <div class="col-9">خرید سرویس جدید</div>
+                                    <div class="col-1">
+                                        <a class="iedit"><i class="fa fa-edit text-success"></i></a>
+                                    </div>
+                                    <div class="col-1">
+                                        <a style="cursor: pointer;" class="itrash"><i class="fa fa-trash text-danger"></i></a>
+                                    </div>
+                                </div>
+                                <!-- task-4 -->
+                                 <div class="row my-4 py-3 shadow align-items-center ptaskcard">
+                                    <div class="col-1">
+                                        <input type="checkbox" checked>
+                                    </div>
+                                    <div class="col-9">خرید سرویس جدید</div>
+                                    <div class="col-1">
+                                        <a class="iedit"><i class="fa fa-edit text-success"></i></a>
+                                    </div>
+                                    <div class="col-1">
+                                        <a style="cursor: pointer;" class="itrash"><i class="fa fa-trash text-danger"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- tables -->
+    <section>
+        <div class="container-fluid">
+            <div class="row mb-5">
+                <div class="col-xl-10 col-lg-9 col-md-8 mt-5 me-auto">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h3 class="text-muted text-center my-5">پرداختی ها</h3>
+                            <table class="table table-dark table-hover text-center">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>نام</th>
+                                        <th>مبلغ</th>
+                                        <th>تاریخ</th>
+                                        <th>وضعیت</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>احمد احمدی</td>
+                                        <td>150000</td>
+                                        <td>1403/1/2</td>
+                                        <td><span class="badge bg-success w-75 p-2">پرداخت شده</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>محمد رضایی</td>
+                                        <td>370000</td>
+                                        <td>1403/5/6</td>
+                                        <td><span class="badge bg-danger w-75 p-2">پرداخت نشده</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>علی محمدی</td>
+                                        <td>100000</td>
+                                        <td>1403/2/4</td>
+                                        <td><span class="badge bg-warning w-75 p-2">انتظار</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>رضا محمدی</td>
+                                        <td>550000</td>
+                                        <td>1403/3/2</td>
+                                        <td><span class="badge bg-success w-75 p-2">پرداخت شده</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">&laquo;</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">3</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">2</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4 active">1</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">&raquo;</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-6">
+                            <h3 class="text-muted text-center my-5">تیکت های اخیر</h3>
+                            <table class="table table-striped table-hover text-center">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>نام</th>
+                                        <th>تاریخ</th>
+                                        <th>عملیات</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>احمد احمدی</td>
+                                        <td>1403/1/2</td>
+                                        <td><span class="badge bg-primary w-75 p-2">پاسخ</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>احمد احمدی</td>
+                                        <td>1403/1/2</td>
+                                        <td><span class="badge bg-primary w-75 p-2">پاسخ</span></td>
+                                    </tr> 
+                                    <tr>
+                                        <td>3</td>
+                                        <td>احمد احمدی</td>
+                                        <td>1403/1/2</td>
+                                        <td><span class="badge bg-primary w-75 p-2">پاسخ</span></td>
+                                    </tr> 
+                                    <tr>
+                                        <td>4</td>
+                                        <td>احمد احمدی</td>
+                                        <td>1403/1/2</td>
+                                        <td><span class="badge bg-primary w-75 p-2">پاسخ</span></td>
+                                    </tr> 
+                                </tbody>
+                            </table>
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">&laquo;</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">3</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">2</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4 active">1</a>
+                                </li>
+                                <li class="page-item">
+                                    <a href="" class="page-link px-4">&raquo;</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- activities -->
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-10 col-lg-9 col-md-8 mt-5 me-auto">
+                    <div class="row">
+                        <div class="col-lg-7" id="myaccor">
+                            <h4 class="text-muted mb-4">فعالیت های اخیر</h4>
+                            <div class="card">
+                                <div class="card-header">
+                                    <button class="btn btn-light text-end w-100" data-bs-toggle="collapse" data-bs-target="#cardsub">
+                                        <img src="img/sitetitle2.png" style="width: 50px;height: 50px;margin-left: 10px;">
+                                        محمد یک گفتگو جدید ایجاد کرد
+                                    </button>
+                                </div>
+                                <div class="collapse" id="cardsub" data-bs-parent="#myaccor">
+                                    <div class="card-body">
+                                        <p>سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <button class="btn btn-light text-end w-100" data-bs-toggle="collapse" data-bs-target="#cardsub2">
+                                        <img src="img/sitetitle2.png" style="width: 50px;height: 50px;margin-left: 10px;">
+                                        محمد یک گفتگو جدید ایجاد کرد
+                                    </button>
+                                </div>
+                                <div class="collapse" id="cardsub2" data-bs-parent="#myaccor">
+                                    <div class="card-body">
+                                        <p>سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <button class="btn btn-light text-end w-100" data-bs-toggle="collapse" data-bs-target="#cardsub3">
+                                        <img src="img/sitetitle2.png" style="width: 50px;height: 50px;margin-left: 10px;">
+                                        محمد یک گفتگو جدید ایجاد کرد
+                                    </button>
+                                </div>
+                                <div class="collapse" id="cardsub3" data-bs-parent="#myaccor">
+                                    <div class="card-body">
+                                        <p>سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <div class="card-header">
+                                    <button class="btn btn-light text-end w-100" data-bs-toggle="collapse" data-bs-target="#cardsub4">
+                                        <img src="img/sitetitle2.png" style="width: 50px;height: 50px;margin-left: 10px;">
+                                        محمد یک گفتگو جدید ایجاد کرد
+                                    </button>
+                                </div>
+                                <div class="collapse" id="cardsub4" data-bs-parent="#myaccor">
+                                    <div class="card-body">
+                                        <p>سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید سلام یک سیستم پیامکی جدید در سایت ایجاد کرده ایم که مبتنی بر هوش مصنوعی هست و با کمک آن میتوانید سرعت تایپ خود را افزایش دهید </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="card rounded">
+                                <div class="card-body">
+                                    <h5 class="text-muted text-center mb-4">پست های جدید</h5>
+                                    <ul class="list-inline text-center">
+                                        <li class="list-inline-item px-3">
+                                            <a href="" class="h6 text-muted">
+                                                <i class="fas fa-pencil text-success"></i>
+                                                <span>وضعیت</span>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item px-3">
+                                            <a href="" class="h6 text-muted">
+                                                <i class="fas fa-camera text-info"></i>
+                                                <span>تصویر</span>
+                                            </a>
+                                        </li>
+                                        <li class="list-inline-item px-3">
+                                            <a href="" class="h6 text-muted">
+                                                <i class="fas fa-map-marked text-danger"></i>
+                                                <span>مکان</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <form action="">
+                                        <div class="input-group">
+                                            <input type="text" class="form-control" placeholder="تایپ کنید">
+                                            <button class="w-100 text-white py-2 my-2 bg-primary rounded" style="border: none;outline: none;">ارسال</button>
+                                        </div>
+                                    </form>
+                                    <div class="row my-3">
+                                        <div class="col-6">
+                                            <div class="card">
+                                                <i class="fa fa-calendar w-100 m-auto py-3 text-warning fa-3x"></i>
+                                                <div class="card-body">
+                                                    <p class="card-text text-center">سه شنبه 20 خرداد</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="card">
+                                                <i class="fa fa-clock w-100 m-auto py-3 text-warning fa-3x"></i>
+                                                <div class="card-body">
+                                                    <p class="card-text text-center">2 بعد از ظهر</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- footer -->
+    <footer>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-10 col-lg-9 col-md-8 mt-5 me-auto">
+                    <div class="row">
+                        <div class="col-lg-12 text-center">
+                            <ul class="list-inline"> 
+                                <li class="list-inline-item">
+                                    <a href="" class="text-dark text-decoration-none me-4">درباره ما</a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="" class="text-dark text-decoration-none me-4">پشتیبانی</a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="" class="text-dark text-decoration-none me-4">وبلاگ</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/panel.js"></script>
+</body>
+</html>
